@@ -5,3 +5,5 @@ require "minitest/autorun"
 require "capybara/rails"
 
 require "trailblazer/core"
+
+Minitest::Spec.include(Trailblazer::Core::Utils::AssertEqual)
