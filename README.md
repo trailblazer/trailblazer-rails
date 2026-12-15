@@ -42,8 +42,10 @@ Before `trailblazer-rails` 2.3.0 you could activate or disable the `trailblazer-
 If you feel like contributing, you can run the test suite per Rails version as follows.
 
 ```
-$ BUNDLE_GEMFILE=gemfiles/rails_7.0.gemfile bundle exec rake db:create db:schema:load test
+$ BUNDLE_GEMFILE=gemfiles/rails_7.1.gemfile bundle exec rake db:create db:schema:load test
 ```
+
+BUNDLE_GEMFILE=gemfiles/rails_7.1.gemfile RAILS_ENV=test t test/integration/operation_test.rb
 
 Successful merges will be rewarded with at least one beer!
 
