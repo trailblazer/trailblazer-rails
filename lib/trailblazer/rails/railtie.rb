@@ -15,7 +15,7 @@ module Trailblazer
 
     initializer "trailblazer.load_macros", before: "finisher_hook" do
       [
-      # Acti[Trailblazer::Activity::FastTrack,  # DISCUSS: remove?
+        Trailblazer::Activity::FastTrack,  # DISCUSS: remove?
         Trailblazer::Operation # we need to add this because we're using :adds, so both normalizers get updated.
       ].each do |topology|
         _, _, builder, helpers_module = Trailblazer::Activity::DSL::Topology.build(
@@ -29,7 +29,7 @@ module Trailblazer
       end
 
       [
-      # Acti[Trailblazer::Activity::FastTrack,  # DISCUSS: remove?
+        Trailblazer::Activity::FastTrack,
         Trailblazer::Operation # we need to add this because we're using :adds, so both normalizers get updated.
       ].each do |topology|
         _, _, builder, helpers_module = Trailblazer::Activity::DSL::Topology.build(
